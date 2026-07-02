@@ -27,6 +27,13 @@ class STextStyle {
       color: Color(0xff414754),
     ),
   );
+  static final TextStyle forgotInputText = GoogleFonts.inter(
+    textStyle: TextStyle(
+      fontSize: 12,
+      fontWeight: FontWeight.w600,
+      color: Color(0xff005BBF),
+    ),
+  );
   static final TextStyle termAndCondtion = GoogleFonts.inter(
     textStyle: TextStyle(
       fontSize: 12,
@@ -41,6 +48,12 @@ class STextStyle {
       fontSize: 12,
       fontWeight: FontWeight.normal,
       color: Color(0xff727785),
+    ),
+  );
+  static final TextStyle authTextButton = GoogleFonts.inter(
+    textStyle: TextStyle(
+      fontSize: 12,
+      fontWeight: FontWeight.w600,
     ),
   );
 }

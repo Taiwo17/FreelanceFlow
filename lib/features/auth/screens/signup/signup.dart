@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:freelanceflow/features/auth/screens/signin/signin.dart';
 import 'package:freelanceflow/features/auth/screens/signup/styles/text_syle.dart';
+import 'package:freelanceflow/features/auth/screens/signup/widget/button_field.dart';
 import 'package:freelanceflow/features/auth/screens/signup/widget/input_field.dart';
 import 'package:freelanceflow/features/auth/screens/signup/widget/social_login.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -179,31 +181,14 @@ class _SignupState extends State<Signup> {
                         ],
                       ),
 
-                      SizedBox(height: 16),
+                      const SizedBox(height: 16),
 
-                      SizedBox(
-                        height: 56,
-                        width: double.infinity,
-                        child: ElevatedButton.icon(
-                          onPressed: () {},
-                          label: const Text(
-                            'Sign up',
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                          icon: Icon(Icons.arrow_forward),
-                          iconAlignment: IconAlignment.end,
-                          style: ElevatedButton.styleFrom(
-                            backgroundColor: Color(0xff1A73E8),
-                            foregroundColor: Colors.white,
-                            shape: RoundedRectangleBorder(
-                              borderRadius: BorderRadiusGeometry.circular(8),
-                            ),
-                          ),
-                        ),
+                      // Sign up
+                      ButtonField(
+                        text: 'Sign up',
+                        onPressed: () {},
                       ),
+
                       const SizedBox(height: 32),
 
                       // continue with us text
@@ -256,6 +241,12 @@ class _SignupState extends State<Signup> {
                                 recognizer: TapGestureRecognizer()
                                   ..onTap = () {
                                     // Open Terms
+                                    Navigator.push(
+                                      context,
+                                      MaterialPageRoute(
+                                        builder: (context) => Signin(),
+                                      ),
+                                    );
                                   },
                               ),
                             ],
