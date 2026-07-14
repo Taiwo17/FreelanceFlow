@@ -23,15 +23,15 @@ class SocialLogin extends StatelessWidget {
           borderRadius: BorderRadius.circular(12),
         ),
         child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Image.asset(
               imagePath,
               width: 24,
               height: 24,
             ),
-            const SizedBox(width: 6),
-            Text(text),
+            const SizedBox(width: 8),
+            Text(text, textAlign: TextAlign.center),
           ],
         ),
       ),

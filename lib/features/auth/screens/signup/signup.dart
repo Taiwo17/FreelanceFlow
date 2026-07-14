@@ -4,6 +4,8 @@ import 'package:freelanceflow/features/auth/screens/signup/styles/text_syle.dart
 import 'package:freelanceflow/features/auth/screens/signup/widget/button_field.dart';
 import 'package:freelanceflow/features/auth/screens/signup/widget/input_field.dart';
 import 'package:freelanceflow/features/auth/screens/signup/widget/social_login.dart';
+import 'package:freelanceflow/features/freelancers/screens/dashboard/freelancer_dashboard.dart';
+import 'package:freelanceflow/features/main/screen/main_screen.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:flutter/gestures.dart';
 
@@ -186,7 +188,14 @@ class _SignupState extends State<Signup> {
                       // Sign up
                       ButtonField(
                         text: 'Sign up',
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => MainScreen(),
+                            ),
+                          );
+                        },
                       ),
 
                       const SizedBox(height: 32),
@@ -209,14 +218,15 @@ class _SignupState extends State<Signup> {
                       const SizedBox(height: 32),
 
                       // social login
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      Column(
+                        // mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
                           SocialLogin(
                             imagePath: 'assets/images/google_img.png',
                             text: 'Google',
                             onTap: googleSignIn,
                           ),
+                          const SizedBox(height: 10),
                           SocialLogin(
                             imagePath: 'assets/images/github.png',
                             text: 'GitHub',
